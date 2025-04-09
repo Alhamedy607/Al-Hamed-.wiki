@@ -1,0 +1,1 @@
+[The Al-Hamed Equation in Nuclear Fusion Energy: An Improvement to the Classical Fusion Equation](https://drive.google.com/file/d/11rYh3aKuF1BKuPj_4CE2MZuIzE8nomzJ/view?usp=drivesdk)Welcome to the Al-Hamed- wiki!
